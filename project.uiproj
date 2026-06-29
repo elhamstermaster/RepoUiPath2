@@ -1,0 +1,6 @@
+{
+  "Name": "A2Project",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
